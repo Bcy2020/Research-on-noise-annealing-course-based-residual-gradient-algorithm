@@ -34,7 +34,12 @@ import numpy as np
 ###############################################################################
 
 class FrozenLakeEnv:
-    """A deterministic FrozenLake‑like environment for arbitrary maps.
+    """A FrozenLake‑like environment for arbitrary maps.
+
+    Supports *slippery* dynamics: on every step, with probability
+    ``slip_prob`` the agent's chosen action is replaced by a different
+    random action (uniform over the other 3 actions). Set
+    ``slip_prob=0.0`` for deterministic dynamics.
 
     The map is specified as a list of strings where each character
     represents a tile:
@@ -56,9 +61,11 @@ class FrozenLakeEnv:
         3: (-1, 0),  # up
     }
 
-    def __init__(self, map_desc: list[str]):
+    def __init__(self, map_desc: list[str], *, slip_prob: float = 0.0):
         assert map_desc, "map_desc must be a non‑empty list of strings"
+        assert 0.0 <= slip_prob <= 1.0, "slip_prob must be in [0, 1]"
         self.MAP = map_desc
+        self.slip_prob = float(slip_prob)
         self.n_rows = len(self.MAP)
         self.n_cols = len(self.MAP[0])
         for row in self.MAP:
@@ -90,6 +97,8 @@ class FrozenLakeEnv:
                 self.P[s, a] = self._compute_transition(s, a)
         self._state = self.start_state
         self._done = False
+        # RNG used for slip sampling (can be overridden via reset(rng=...)).
+        self._rng: np.random.Generator = np.random.default_rng()
 
     def _compute_transition(self, s: int, a: int):
         """Return (next_state, reward, done) for state s and action a."""
@@ -109,7 +118,17 @@ class FrozenLakeEnv:
             return (next_state, 1.0, True)
         return (next_state, 0.0, False)
 
-    def reset(self, *, seed: int | None = None):
+    def reset(self, *, seed: int | None = None, rng: np.random.Generator | None = None):
+        """Reset to the start state.
+
+        If ``rng`` is provided, it will be used for stochastic transitions
+        (slip sampling). Otherwise, if ``seed`` is provided, a new RNG is
+        created from that seed.
+        """
+        if rng is not None:
+            self._rng = rng
+        elif seed is not None:
+            self._rng = np.random.default_rng(seed)
         self._state = self.start_state  # type: ignore[assignment]
         self._done = False
         return self._state
@@ -118,6 +137,13 @@ class FrozenLakeEnv:
         if self._done:
             # Already terminated; keep state and return zero reward to avoid accidental reward leakage.
             return self._state, 0.0, True, False, {}
+
+        # Slippery dynamics: with probability slip_prob, execute a different random action.
+        if self.slip_prob > 0.0 and self._rng.random() < self.slip_prob:
+            # Choose uniformly among the other 3 actions.
+            other_actions = [a for a in range(self.nA) if a != action]
+            action = int(self._rng.choice(other_actions))
+
         next_state, reward, done = self.P[self._state, action]
         self._state = next_state
         self._done = done
@@ -189,7 +215,8 @@ def run_episode(env: FrozenLakeEnv, Q: np.ndarray, algo: str, episode: int,
     success : float
         Indicator (1 or 0) signalling if the goal was reached.
     """
-    state = env.reset()
+    # Use the same RNG as the agent so environment stochasticity is reproducible per seed.
+    state = env.reset(rng=rng)
     done = False
     total_reward = 0.0
     success = 0.0
@@ -298,7 +325,8 @@ def main() -> None:
         "FHHHHHHHHHHHHHFG",
     ]
 
-    env = FrozenLakeEnv(lake_16x16)
+    # Make the lake slippery: 0.3 probability to slip each step.
+    env = FrozenLakeEnv(lake_16x16, slip_prob=0.3)
     # Hyperparameters
     EPISODES = 10000   # reduce episodes further for a quick demonstration
     T_ANNEAL = 5000  # annealing period adjusted proportionally

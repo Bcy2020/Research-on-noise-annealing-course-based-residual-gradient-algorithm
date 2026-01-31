@@ -1,25 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="2e889d63-e63a-4157-af3a-6e6dd454a580" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/scRL_study.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/lunarlander-v1/img.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/lunarlander-v1/scRL.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/lunarlander-v1/test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/lunarlander_experimentv2/scRL.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/lunarlander_experimentv2/test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/keys/auto_run_keycorridor_s3r1_tabular.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/keys/auto_run_keycorridor_s3r1_tabular_parallel.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/keys/keycorridor_s3r1_tabular.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/keys/keycorridor_s3r1_tabular_parallel.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_expirement/network_experiment.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_expirement/scRL.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tabular_exp/auto_run_complex_experiments.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tabular_exp/tabular_experiment_complex_fixed.py" afterDir="false" />
+    <list default="true" id="2e889d63-e63a-4157-af3a-6e6dd454a580" name="更改" comment="continue to experiment">
+      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/raw_runs_20260131_160158.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/raw_runs_20260131_214255.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/summary_20260131_160158.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/summary_20260131_214255.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tabular_exp/tabular_experiment_complex_fixed.py" beforeDir="false" afterPath="$PROJECT_DIR$/tabular_exp/tabular_experiment_complex_fixed.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,41 +42,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.auto_run_complex_experiments.executor&quot;: &quot;Run&quot;,
-    &quot;Python.auto_run_keycorridor_s3r1_tabular_parallel.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.network_experiment.executor&quot;: &quot;Run&quot;,
-    &quot;Python.scRL.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tabular_experiment.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tabular_experiment_complex.executor&quot;: &quot;Run&quot;,
-    &quot;Python.test (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.test (2).executor&quot;: &quot;Run&quot;,
-    &quot;Python.test.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;E:/pythonproject/scRL_study/keys/results_keycorridor_s3r1&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.auto_run_complex_experiments.executor": "Run",
+    "Python.auto_run_keycorridor_s3r1_tabular_parallel.executor": "Run",
+    "Python.keycorridor_experiment.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.network_experiment.executor": "Run",
+    "Python.scRL.executor": "Run",
+    "Python.tabular_experiment.executor": "Run",
+    "Python.tabular_experiment_complex.executor": "Run",
+    "Python.test (1).executor": "Run",
+    "Python.test (2).executor": "Run",
+    "Python.test.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "E:/pythonproject/scRL_study/tabular_exp",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/新建临时文件&quot;: [
-      &quot;TEXT&quot;
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/新建临时文件": [
+      "TEXT"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\pythonproject\scRL_study\tabular_exp" />
+      <recent name="E:\pythonproject\scRL_study\keyscorridor_net" />
       <recent name="E:\pythonproject\scRL_study\keys\results_keycorridor_s3r1" />
       <recent name="E:\pythonproject\scRL_study\keys" />
       <recent name="E:\pythonproject\scRL_study\new_expirement" />
-      <recent name="E:\pythonproject\scRL_study" />
-      <recent name="E:\pythonproject\scRL_study\classes\lunarlander_experimentv2" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="E:\pythonproject\scRL_study\keys" />
@@ -96,7 +85,7 @@
       <recent name="E:\pythonproject\scRL_study\classes" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.auto_run_keycorridor_s3r1_tabular_parallel">
+  <component name="RunManager" selected="Python.auto_run_complex_experiments">
     <configuration name="auto_run_complex_experiments" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="scRL_study" />
       <option name="ENV_FILES" value="" />
@@ -145,6 +134,30 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="keycorridor_experiment" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="scRL_study" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/keyscorridor_net" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/keyscorridor_net/keycorridor_experiment.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="network_experiment" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="scRL_study" />
       <option name="ENV_FILES" value="" />
@@ -161,30 +174,6 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/new_expirement/network_experiment.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="tabular_experiment" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="scRL_study" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tabular_experiment.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -219,11 +208,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.auto_run_keycorridor_s3r1_tabular_parallel" />
         <item itemvalue="Python.auto_run_complex_experiments" />
+        <item itemvalue="Python.keycorridor_experiment" />
+        <item itemvalue="Python.auto_run_keycorridor_s3r1_tabular_parallel" />
         <item itemvalue="Python.network_experiment" />
         <item itemvalue="Python.tabular_experiment_complex" />
-        <item itemvalue="Python.tabular_experiment" />
       </list>
     </recent_temporary>
   </component>
@@ -255,14 +244,60 @@
       <workItem from="1769842791042" duration="663000" />
       <workItem from="1769846463378" duration="3857000" />
       <workItem from="1769859733031" duration="52000" />
+      <workItem from="1769861719637" duration="4796000" />
     </task>
+    <task id="LOCAL-00001" summary="continue to experiment">
+      <option name="closed" value="true" />
+      <created>1769861842688</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1769861842688</updated>
+    </task>
+    <task id="LOCAL-00002" summary="continue to experiment">
+      <option name="closed" value="true" />
+      <created>1769862211248</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1769862211248</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="continue to experiment" />
+    <option name="LAST_COMMIT_MESSAGE" value="continue to experiment" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/scRL_study$auto_run_complex_experiments.coverage" NAME="auto_run_complex_experiments 覆盖结果" MODIFIED="1769849075072" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tabular_exp" />
+    <SUITE FILE_PATH="coverage/scRL_study$keycorridor_experiment.coverage" NAME="keycorridor_experiment 覆盖结果" MODIFIED="1769862237744" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/keyscorridor_net" />
+    <SUITE FILE_PATH="coverage/scRL_study$auto_run_complex_experiments.coverage" NAME="auto_run_complex_experiments 覆盖结果" MODIFIED="1769866975161" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tabular_exp" />
     <SUITE FILE_PATH="coverage/scRL_study$scRL.coverage" NAME="scRL 覆盖结果" MODIFIED="1768657880437" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/classes" />
     <SUITE FILE_PATH="coverage/scRL_study$tabular_experiment_complex.coverage" NAME="tabular_experiment_complex 覆盖结果" MODIFIED="1769842808719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/scRL_study$tabular_experiment.coverage" NAME="tabular_experiment 覆盖结果" MODIFIED="1769827126778" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
