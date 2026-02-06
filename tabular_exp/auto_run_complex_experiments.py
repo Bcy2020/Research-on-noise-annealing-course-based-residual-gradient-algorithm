@@ -45,21 +45,21 @@ def import_backend():
 
 LAKE_16x16 = [
     "SFFFFFFFFFFFFFFF",
-    "HHHHHHHHHHHHHHHF",
+    "HHHHFFFFFHHHHHHF",
     "FFFFFFFFFFFFFFHF",
-    "FHHHHHHHHHHHHHHF",
+    "FHHHHHHFFFFFHHHF",
     "FHFFFFFFFFFFFFFF",
-    "FHFHHHHHHHHHHHHF",
+    "FHFHHFFFFFFHHHHF",
     "FHFFFFFFFFFFFFFF",
-    "FHFHHHHHHHHHHHHF",
+    "FHFHHHFFFFFFFHHF",
     "FHFFFFFFFFFFFFFF",
-    "FHFHHHHHHHHHHHHF",
+    "FHFHHFFFFFHHHHHF",
     "FHFFFFFFFFFFFFFF",
-    "FHFHHHHHHHHHHHHF",
-    "FHFFFFFFFFFFFFFF",
-    "FHHHHHHHHHHHHHHF",
+    "FHFHHHFHHFFFFFHF",
+    "FHFFFFFHFHFFHHHH",
+    "FHHHFFFFFHFFHHHF",
     "FFFFFFFFFFFFFFHF",
-    "FHHHHHHHHHHHHHFG",
+    "FHHHFFFFFHFHHHFG",
 ]
 
 
@@ -77,7 +77,7 @@ def main():
                         help="Directory to save csv outputs.")
     parser.add_argument("--repeats", type=int, default=3,
                         help="Repeats per (episodes, algorithm), must be 3-5.")
-    parser.add_argument("--master_seed", type=int, default=20260131,
+    parser.add_argument("--master_seed", type=int, default=20260206,
                         help="Master RNG seed for generating per-run seeds.")
     parser.add_argument("--episodes_start", type=int, default=2000)
     parser.add_argument("--episodes_end", type=int, default=10000)
@@ -88,7 +88,7 @@ def main():
         raise ValueError("--repeats must be in [3, 5].")
 
     backend, backend_name = import_backend()
-    env = backend.FrozenLakeEnv(LAKE_16x16)
+    env = backend.FrozenLakeEnv(LAKE_16x16,slip_prob=0)
 
     # Hyperparameters (keep consistent with your complex script)
     ALPHA = 0.2
@@ -99,7 +99,7 @@ def main():
     R_SCALE = 0.1
 
     # Keep EPS_START_OURS unchanged (per your requirement)
-    EPS_START_OURS = 1
+    EPS_START_OURS = 0.3
 
     ALGOS = ["baseline", "ours", "ablation_anneal_noR", "ablation_R_noanneal"]
 

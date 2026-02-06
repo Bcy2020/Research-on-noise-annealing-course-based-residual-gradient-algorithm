@@ -2,11 +2,17 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="2e889d63-e63a-4157-af3a-6e6dd454a580" name="更改" comment="continue to experiment">
-      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/raw_runs_20260131_160158.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/raw_runs_20260131_214255.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/summary_20260131_160158.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tabular_exp/results_complex/summary_20260131_214255.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/lunarlander-v1/img.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/lunarlander-v1/scRL.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/lunarlander-v1/test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/lunarlander_experimentv2/scRL.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/lunarlander_experimentv2/test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/keys/auto_run_keycorridor_s3r1_tabular.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/keys/auto_run_keycorridor_s3r1_tabular_parallel.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/keys/keycorridor_s3r1_tabular.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/keys/keycorridor_s3r1_tabular_parallel.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tabular_exp/auto_run_complex_experiments.py" beforeDir="false" afterPath="$PROJECT_DIR$/tabular_exp/auto_run_complex_experiments.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tabular_exp/tabular_experiment_complex_fixed.py" beforeDir="false" afterPath="$PROJECT_DIR$/tabular_exp/tabular_experiment_complex_fixed.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -61,7 +67,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "E:/pythonproject/scRL_study/tabular_exp",
+    "last_opened_file_path": "E:/pythonproject/scRL_study/classes",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
     "vue.rearranger.settings.migration": "true"
   },
@@ -73,11 +79,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\pythonproject\scRL_study\classes" />
       <recent name="E:\pythonproject\scRL_study\tabular_exp" />
       <recent name="E:\pythonproject\scRL_study\keyscorridor_net" />
       <recent name="E:\pythonproject\scRL_study\keys\results_keycorridor_s3r1" />
       <recent name="E:\pythonproject\scRL_study\keys" />
-      <recent name="E:\pythonproject\scRL_study\new_expirement" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="E:\pythonproject\scRL_study\keys" />
@@ -244,7 +250,9 @@
       <workItem from="1769842791042" duration="663000" />
       <workItem from="1769846463378" duration="3857000" />
       <workItem from="1769859733031" duration="52000" />
-      <workItem from="1769861719637" duration="4796000" />
+      <workItem from="1769861719637" duration="4812000" />
+      <workItem from="1769869488581" duration="862000" />
+      <workItem from="1770367286555" duration="2196000" />
     </task>
     <task id="LOCAL-00001" summary="continue to experiment">
       <option name="closed" value="true" />
@@ -262,7 +270,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769862211248</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="continue to experiment">
+      <option name="closed" value="true" />
+      <created>1769868659852</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1769868659852</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -297,7 +313,7 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/scRL_study$keycorridor_experiment.coverage" NAME="keycorridor_experiment 覆盖结果" MODIFIED="1769862237744" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/keyscorridor_net" />
-    <SUITE FILE_PATH="coverage/scRL_study$auto_run_complex_experiments.coverage" NAME="auto_run_complex_experiments 覆盖结果" MODIFIED="1769866975161" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tabular_exp" />
+    <SUITE FILE_PATH="coverage/scRL_study$auto_run_complex_experiments.coverage" NAME="auto_run_complex_experiments 覆盖结果" MODIFIED="1770367693546" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tabular_exp" />
     <SUITE FILE_PATH="coverage/scRL_study$scRL.coverage" NAME="scRL 覆盖结果" MODIFIED="1768657880437" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/classes" />
     <SUITE FILE_PATH="coverage/scRL_study$tabular_experiment_complex.coverage" NAME="tabular_experiment_complex 覆盖结果" MODIFIED="1769842808719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/scRL_study$tabular_experiment.coverage" NAME="tabular_experiment 覆盖结果" MODIFIED="1769827126778" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

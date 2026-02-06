@@ -324,9 +324,7 @@ def main() -> None:
         "FFFFFFFFFFFFFFHF",
         "FHHHHHHHHHHHHHFG",
     ]
-
-    # Make the lake slippery: 0.3 probability to slip each step.
-    env = FrozenLakeEnv(lake_16x16, slip_prob=0.3)
+    env = FrozenLakeEnv(lake_16x16, slip_prob=0)
     # Hyperparameters
     EPISODES = 10000   # reduce episodes further for a quick demonstration
     T_ANNEAL = 5000  # annealing period adjusted proportionally
